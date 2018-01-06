@@ -7,5 +7,3 @@
 **bold text**
 
 _italics_
-
-foobar
